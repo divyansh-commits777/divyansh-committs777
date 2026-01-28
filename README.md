@@ -143,4 +143,4 @@ Feel free to reach out for collaboration, technical discussions, or infrastructu
 
 ## 🌐 Portfolio
 
-[View my interactive portfolio](https://divyansh-committs777.github.io/divyansh-pathak-portfolio) → Full tech stack, projects, and impact metrics with animations.
+[View my interactive portfolio](https://divyansh-commits777.github.io/divyansh-pathak-portfolio) → Full tech stack, projects, and impact metrics with animations.
