@@ -139,3 +139,8 @@ Feel free to reach out for collaboration, technical discussions, or infrastructu
 **Committed to building reliable, observable, and scalable systems**
 
 </div>
+
+
+## 🌐 Portfolio
+
+[View my interactive portfolio](https://divyansh-committs777.github.io/divyansh-pathak-portfolio) → Full tech stack, projects, and impact metrics with animations.
